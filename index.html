@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jardín Polinizador en Traspatio – Aplicación móvil para informar, guiar y organizar jardines polinizadores." />
+  <title>Jardín Polinizador en Traspatio</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVEGACIÓN
+  ============================================================ -->
+  <nav>
+    <a class="nav-logo" href="#" onclick="mostrarSeccion('inicio'); return false;">
+      <img src="logo.svg" alt="Logo Jardín Polinizador" />
+      <span>Jardín Polinizador</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#" data-seccion="inicio" class="activo">Inicio</a></li>
+      <li><a href="#" data-seccion="registro">Registro de usuarios</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============================================================
+       SECCIÓN: INICIO
+  ============================================================ -->
+  <section id="inicio" class="seccion activo">
+
+    <div class="hero">
+      <img src="logo.svg" alt="Logo Jardín Polinizador" class="hero-logo" />
+      <h1>Jardín Polinizador en Traspatio</h1>
+      <p class="subtitulo">
+        Una herramienta para aprender, construir y cuidar jardines que alimentan a los polinizadores de tu comunidad.
+      </p>
+    </div>
+
+    <div class="contenido-inicio">
+
+      <!-- Qué son los polinizadores -->
+      <div class="tarjeta">
+        <h2>🌸 ¿Qué son los polinizadores?</h2>
+        <p>
+          Los polinizadores son animales que, al alimentarse del néctar o el polen de las flores,
+          trasladan involuntariamente granos de polen de una planta a otra. Este proceso se llama
+          <strong>polinización</strong> y es esencial para la reproducción de la mayoría de las
+          plantas con flor y para la formación de frutos y semillas.
+        </p>
+        <p>
+          Se estima que más del <strong>75 % de los cultivos alimentarios del mundo</strong>
+          depende, al menos en parte, de la polinización animal. Sin ellos, la biodiversidad
+          y la seguridad alimentaria global estarían gravemente comprometidas.
+          <em>(Fuente: FAO, Servicios de polinización)</em>
+        </p>
+      </div>
+
+      <!-- Ejemplos de polinizadores -->
+      <div class="tarjeta">
+        <h2>🐝 Ejemplos de polinizadores</h2>
+        <p>
+          En México y en muchas regiones del mundo encontramos una gran variedad de polinizadores
+          silvestres. Entre los más importantes están:
+        </p>
+        <div class="lista-polinizadores">
+          <div class="polinizador-item">
+            <span class="emoji">🐝</span>Abejas
+          </div>
+          <div class="polinizador-item">
+            <span class="emoji">🐝</span>Abejorros
+          </div>
+          <div class="polinizador-item">
+            <span class="emoji">🦋</span>Mariposas
+          </div>
+          <div class="polinizador-item">
+            <span class="emoji">🐦</span>Colibríes
+          </div>
+          <div class="polinizador-item">
+            <span class="emoji">🦇</span>Murciélagos<br>nectarívoros
+          </div>
+          <div class="polinizador-item">
+            <span class="emoji">🪲</span>Escarabajos
+          </div>
+        </div>
+        <p style="margin-top:0.9rem;">
+          Cada especie visita diferentes tipos de flores según su tamaño, anatomía y preferencias
+          alimenticias, lo que diversifica y fortalece los ecosistemas donde habitan.
+        </p>
+      </div>
+
+      <!-- Proceso de polinización -->
+      <div class="tarjeta">
+        <h2>🌼 ¿Cómo funciona la polinización?</h2>
+        <p>
+          Cuando un polinizador visita una flor en busca de néctar o alimento, el polen se adhiere
+          a su cuerpo (pelaje, patas o alas). Al trasladarse a la siguiente flor, deposita ese
+          polen en el estigma, permitiendo la <strong>fecundación de la planta</strong>.
+        </p>
+        <p>
+          Como resultado, la planta forma semillas y frutos, garantizando su reproducción y la
+          continuidad de la especie. Un jardín polinizador bien diseñado puede aumentar
+          significativamente la productividad de huertos y áreas verdes cercanas.
+        </p>
+      </div>
+
+      <!-- Qué necesita un jardín polinizador -->
+      <div class="tarjeta">
+        <h2>🏡 ¿Qué necesita un jardín polinizador?</h2>
+        <p>
+          Para que los polinizadores visiten y habiten tu traspatio, el jardín debe ofrecer
+          cuatro elementos básicos:
+        </p>
+        <p>
+          <strong>🌿 Alimento:</strong> flores con néctar y polen accesible durante distintas épocas del año.
+        </p>
+        <p>
+          <strong>🏠 Refugio:</strong> plantas densas, hojarasca, ramas o estructuras pequeñas donde los
+          animales puedan anidar y descansar.
+        </p>
+        <p>
+          <strong>💧 Agua:</strong> un pequeño recipiente o fuente con agua limpia y poco profunda
+          es suficiente para abejas y mariposas.
+        </p>
+        <p>
+          <strong>📐 Espacio:</strong> aunque sea un traspatio pequeño, el diseño adecuado aprovecha
+          cada rincón para instalar flores, trepadoras o macetas colgantes.
+        </p>
+      </div>
+
+      <!-- Plantas recomendadas -->
+      <div class="tarjeta">
+        <h2>🌱 Usa plantas nativas o adaptadas a tu región</h2>
+        <p>
+          Las plantas nativas o bien adaptadas al clima local requieren menos agua y cuidados,
+          y son reconocidas naturalmente por los polinizadores del área. En México, el
+          <strong>cempasúchil</strong> (<em>Tagetes erecta</em>), la <strong>bugambilia</strong>,
+          el <strong>girasol mexicano</strong> y la <strong>lavanda</strong> son excelentes opciones
+          para atraer abejas y mariposas.
+        </p>
+        <p>
+          Consulta las especies recomendadas para tu región en
+          <a href="https://www.biodiversidad.gob.mx" target="_blank" rel="noopener">Biodiversidad Mexicana – CONABIO</a>,
+          donde encontrarás guías sobre jardines para polinizadores adaptadas al contexto mexicano.
+        </p>
+      </div>
+
+      <!-- Alerta ambiental -->
+      <div class="alerta-ambiental">
+        <span class="icono">⚠️</span>
+        <p>
+          <strong>Recomendación ambiental:</strong> evita el uso de insecticidas, herbicidas y
+          plaguicidas en tu jardín o en los alrededores. Muchos de estos químicos son
+          letales para las abejas y otros polinizadores incluso en pequeñas dosis.
+          Opta por control biológico de plagas y fertilizantes orgánicos para mantener tu
+          jardín libre de sustancias dañinas.
+        </p>
+      </div>
+
+      <!-- Fuentes -->
+      <div class="fuentes">
+        <strong>Fuentes consultadas:</strong>
+        <ul style="margin-top:0.4rem; padding-left:1.2rem;">
+          <li>CONABIO – Biodiversidad Mexicana: <em>Polinización y jardines para polinizadores</em>. <a href="https://www.biodiversidad.gob.mx" target="_blank" rel="noopener">biodiversidad.gob.mx</a></li>
+          <li>FAO: <em>Servicios de polinización y su importancia para cultivos y biodiversidad</em>. <a href="https://www.fao.org" target="_blank" rel="noopener">fao.org</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECCIÓN: REGISTRO DE USUARIOS
+  ============================================================ -->
+  <section id="registro" class="seccion">
+
+    <div class="registro-container">
+      <h2>Registro de usuarios</h2>
+      <p class="subtexto">Crea tu cuenta para participar en el proyecto Jardín Polinizador.</p>
+
+      <div class="formulario">
+        <form id="form-registro" novalidate>
+
+          <!-- Nombre completo -->
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Ej. María García López"
+              autocomplete="name"
+            />
+            <span class="msg-error" id="err-nombre">
+              Ingresa tu nombre completo (mínimo 3 caracteres).
+            </span>
+          </div>
+
+          <!-- Correo -->
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input
+              type="email"
+              id="correo"
+              name="correo"
+              placeholder="ejemplo@correo.com"
+              autocomplete="email"
+            />
+            <span class="msg-error" id="err-correo">
+              Ingresa un correo electrónico válido.
+            </span>
+          </div>
+
+          <!-- Contraseña -->
+          <div class="campo">
+            <label for="clave">Contraseña</label>
+            <input
+              type="password"
+              id="clave"
+              name="clave"
+              placeholder="Mínimo 6 caracteres"
+              autocomplete="new-password"
+            />
+            <span class="msg-error" id="err-clave">
+              La contraseña debe tener al menos 6 caracteres.
+            </span>
+          </div>
+
+          <!-- Grupo -->
+          <div class="campo">
+            <label for="grupo">Grupo</label>
+            <input
+              type="text"
+              id="grupo"
+              name="grupo"
+              placeholder="Ej. 4A, 4B, 5A"
+              autocomplete="off"
+            />
+            <span class="msg-error" id="err-grupo">
+              Indica tu grupo (Ej. 4A).
+            </span>
+          </div>
+
+          <!-- Rol -->
+          <div class="campo">
+            <label for="rol">Rol</label>
+            <select id="rol" name="rol">
+              <option value="">— Selecciona un rol —</option>
+              <option value="admin">Administrador</option>
+              <option value="usuario">Usuario</option>
+            </select>
+            <span class="msg-error" id="err-rol">
+              Selecciona el rol que tendrás en la aplicación.
+            </span>
+            <p class="rol-info" id="rol-descripcion"></p>
+          </div>
+
+          <!-- Botón de envío -->
+          <button type="submit" class="btn-registrar">
+            Registrar usuario
+          </button>
+
+          <!-- Mensajes globales -->
+          <div class="mensaje exito" id="msg-exito"></div>
+          <div class="mensaje fallo" id="msg-error-global"></div>
+
+        </form>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============================================================
+       PIE DE PÁGINA
+  ============================================================ -->
+  <footer>
+    <p>
+      <span>Jardín Polinizador en Traspatio</span> &nbsp;·&nbsp;
+      Submódulo 2: Desarrollo de aplicaciones móviles para iOS &nbsp;·&nbsp;
+      Parcial 3
+    </p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

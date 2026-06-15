@@ -1,0 +1,452 @@
+/* ============================================
+   JARDÍN POLINIZADOR EN TRASPATIO
+   Estilos principales - estilos.css
+   ============================================ */
+
+/* --- Variables de color y tipografía --- */
+:root {
+  --verde-oscuro: #1a5c38;
+  --verde-medio: #2d7a4f;
+  --verde-claro: #7ec850;
+  --amarillo: #f4c430;
+  --amarillo-suave: #fdf3c0;
+  --tierra: #8b5e3c;
+  --crema: #f9f6ee;
+  --texto-oscuro: #1e2a1e;
+  --texto-gris: #4a5a4a;
+  --blanco: #ffffff;
+  --sombra: 0 4px 16px rgba(0,0,0,0.10);
+  --radio: 10px;
+}
+
+/* --- Reset y base --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, Arial, sans-serif;
+  background-color: var(--crema);
+  color: var(--texto-oscuro);
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* --- Barra de navegación --- */
+nav {
+  background-color: var(--verde-oscuro);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+}
+
+.nav-logo img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
+.nav-logo span {
+  color: var(--amarillo);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.3px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--blanco);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.93rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.activo {
+  background-color: var(--amarillo);
+  color: var(--verde-oscuro);
+}
+
+/* --- Secciones / páginas --- */
+.seccion {
+  display: none;
+  min-height: calc(100vh - 64px);
+}
+
+.seccion.activo {
+  display: block;
+}
+
+/* ============================================
+   INICIO
+   ============================================ */
+.hero {
+  background: linear-gradient(135deg, var(--verde-oscuro) 0%, var(--verde-medio) 60%, var(--verde-claro) 100%);
+  color: var(--blanco);
+  text-align: center;
+  padding: 4rem 1.5rem 3rem;
+}
+
+.hero-logo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 4px solid var(--amarillo);
+  box-shadow: var(--sombra);
+  margin-bottom: 1.2rem;
+}
+
+.hero h1 {
+  font-size: clamp(1.6rem, 5vw, 2.6rem);
+  font-weight: 800;
+  color: var(--amarillo);
+  text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  margin-bottom: 0.5rem;
+}
+
+.hero p.subtitulo {
+  font-size: 1.05rem;
+  opacity: 0.92;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* --- Tarjetas de información --- */
+.contenido-inicio {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2.5rem 1.2rem 3rem;
+}
+
+.tarjeta {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 1.6rem 1.8rem;
+  margin-bottom: 1.6rem;
+  border-left: 5px solid var(--verde-claro);
+}
+
+.tarjeta h2 {
+  color: var(--verde-oscuro);
+  font-size: 1.2rem;
+  margin-bottom: 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tarjeta p {
+  color: var(--texto-gris);
+  margin-bottom: 0.6rem;
+}
+
+.tarjeta p:last-child {
+  margin-bottom: 0;
+}
+
+/* Polinizadores: lista visual */
+.lista-polinizadores {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.polinizador-item {
+  background: var(--amarillo-suave);
+  border-radius: 8px;
+  padding: 0.8rem 0.5rem;
+  text-align: center;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--verde-oscuro);
+}
+
+.polinizador-item .emoji {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+/* Alerta ambiental */
+.alerta-ambiental {
+  background: linear-gradient(90deg, #fff8e1, #fffde7);
+  border: 2px solid var(--amarillo);
+  border-radius: var(--radio);
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.6rem;
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+}
+
+.alerta-ambiental .icono {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.alerta-ambiental p {
+  color: var(--texto-oscuro);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.alerta-ambiental strong {
+  color: var(--tierra);
+}
+
+/* Fuentes sugeridas */
+.fuentes {
+  font-size: 0.85rem;
+  color: var(--texto-gris);
+  border-top: 1px solid #e0e0d0;
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
+
+.fuentes a {
+  color: var(--verde-medio);
+}
+
+/* ============================================
+   REGISTRO DE USUARIOS
+   ============================================ */
+.registro-container {
+  max-width: 520px;
+  margin: 2.5rem auto;
+  padding: 0 1.2rem 3rem;
+}
+
+.registro-container h2 {
+  color: var(--verde-oscuro);
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+  text-align: center;
+}
+
+.registro-container .subtexto {
+  text-align: center;
+  color: var(--texto-gris);
+  margin-bottom: 1.8rem;
+  font-size: 0.95rem;
+}
+
+.formulario {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 2rem 1.8rem;
+}
+
+.campo {
+  margin-bottom: 1.2rem;
+}
+
+.campo label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--verde-oscuro);
+  margin-bottom: 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 2px solid #d0e0d0;
+  border-radius: 7px;
+  font-size: 0.97rem;
+  color: var(--texto-oscuro);
+  background: var(--crema);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.campo select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%231a5c38' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 2.5rem;
+  cursor: pointer;
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: none;
+  border-color: var(--verde-claro);
+  box-shadow: 0 0 0 3px rgba(126,200,80,0.2);
+  background: var(--blanco);
+}
+
+.campo input.error,
+.campo select.error {
+  border-color: #e53935;
+  box-shadow: 0 0 0 3px rgba(229,57,53,0.1);
+}
+
+.campo .msg-error {
+  color: #c62828;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+  display: none;
+}
+
+.campo .msg-error.visible {
+  display: block;
+}
+
+/* Rol: descripción visual */
+.rol-info {
+  font-size: 0.82rem;
+  color: var(--texto-gris);
+  margin-top: 0.3rem;
+}
+
+.btn-registrar {
+  width: 100%;
+  background: var(--verde-oscuro);
+  color: var(--blanco);
+  border: none;
+  border-radius: 8px;
+  padding: 0.9rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.2s, transform 0.1s;
+  letter-spacing: 0.3px;
+}
+
+.btn-registrar:hover {
+  background: var(--verde-medio);
+}
+
+.btn-registrar:active {
+  transform: scale(0.98);
+}
+
+/* Mensajes de confirmación / error global */
+.mensaje {
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin-top: 1.2rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: none;
+}
+
+.mensaje.exito {
+  background: #e8f5e9;
+  color: #1b5e20;
+  border: 1.5px solid #66bb6a;
+}
+
+.mensaje.fallo {
+  background: #ffebee;
+  color: #b71c1c;
+  border: 1.5px solid #ef9a9a;
+}
+
+.mensaje.visible {
+  display: block;
+}
+
+/* ============================================
+   PIE DE PÁGINA
+   ============================================ */
+footer {
+  background: var(--verde-oscuro);
+  color: rgba(255,255,255,0.7);
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 0.85rem;
+}
+
+footer span {
+  color: var(--amarillo);
+  font-weight: 600;
+}
+
+/* ============================================
+   RESPONSIVE - CELULAR
+   ============================================ */
+@media (max-width: 600px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .nav-logo span {
+    font-size: 0.88rem;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    font-size: 0.88rem;
+    padding: 0.45rem 0.85rem;
+  }
+
+  .hero {
+    padding: 2.5rem 1rem 2rem;
+  }
+
+  .hero-logo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .contenido-inicio {
+    padding: 1.5rem 0.8rem 2rem;
+  }
+
+  .tarjeta {
+    padding: 1.2rem 1.1rem;
+  }
+
+  .lista-polinizadores {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.7rem;
+  }
+
+  .formulario {
+    padding: 1.4rem 1.1rem;
+  }
+
+  .registro-container {
+    padding: 0 0.8rem 2rem;
+    margin-top: 1.5rem;
+  }
+}
